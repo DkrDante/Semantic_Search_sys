@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy / Ruff / type checkers
+.mypy_cache/
+.ruff_cache/
+
+# sentence-transformers model cache
+.cache/
+~/.cache/huggingface/
+
+# Dataset (download via sklearn or from https://archive.ics.uci.edu/dataset/113/twenty+newsgroups)
+twenty+newsgroups/
+
+# ChromaDB (if ever switched to persistent mode)
+chroma_data/
+
+# Environment variables
+.env
+.env.*
+
+# Docker
+*.tar
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Distribution / packaging
+*.spec
+pip-wheel-metadata/
